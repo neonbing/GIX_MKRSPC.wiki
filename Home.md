@@ -1,1 +1,1 @@
-Welcome to the GIX_MKRSPC_Wiki wiki!
+Welcome to the GIX_MKRSPC wiki!
